@@ -2,6 +2,8 @@
 
 This page documents how to upload `.ome.tif` images, inspect image quality, configure channel metadata, and define ROIs using [OMERO](https://www.openmicroscopy.org/omero/) on the O2 cluster at Harvard Medical School.
 
+* Update the following contents by merging [this page](https://github.com/GuerrieroLab/Run_omero).
+
 ##	1.	Inspecting Image Quality in OMERO
 
 OMERO provides a convenient interface for reviewing MCMICRO-processed images. The web client allows for ROI annotation, while the command-line interface (CLI) on O2 supports batch image import and metadata editing.

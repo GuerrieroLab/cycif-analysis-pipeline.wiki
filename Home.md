@@ -10,22 +10,21 @@ The pipeline integrates the following tools:
 - [CycifAnalyzeR](https://github.com/kenichi-shimada/CycifAnalyzeR) for downstream spatial and quantitative analysis in R
 
 ---
-
 ## 🔁 Workflow Overview
 
-### 1. [[Run MCMICRO]]
+### [[1. Run MCMICRO]]
 Run MCMICRO to perform image stitching, illumination correction, segmentation, and quantification. The output includes single-cell intensity tables from various compartments (e.g., nuclear, cytoplasmic, membrane).
 
-### 2. [[ROI Annotation in OMERO]]
+### [[2. ROI Annotation in OMERO]]
 Use OMERO to define and export regions of interest (ROIs), aligning them with segmentation outputs from MCMICRO. These ROIs restrict analysis to biologically relevant areas.
 
-### 3. [[Perform gating with Gater]]
+### [[3. Perform gating with Gater]]
 Use Gater for interactive, marker-based gating to assign cell types and export gated cell masks. This step supports manual calling of cells expressing individual markers.
 
-### 4. [[Merge Quantification Tables and Gates]]
+### [[4. Merge Quantification Tables and Gates]]
 Merge multi-compartment quantification outputs and apply thresholding to clean segmentation artifacts and exclude poor-quality cells.
 
-### 5. [[Spatial and Quantitative Analysis with CycifAnalyzeR]]
+### [[5. Spatial and Quantitative Analysis with CycifAnalyzeR]]
 Compile gated data into CycifStack objects and analyze them using CycifAnalyzeR. This includes cell type validation, local density estimation, spatial pattern analysis, and statistical modeling.
 
 ---
