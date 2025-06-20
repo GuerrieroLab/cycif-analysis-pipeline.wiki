@@ -30,17 +30,4 @@ Compile gated data into CycifStack objects and analyze them using CycifAnalyzeR.
 
 ---
 
-## 📁 Contents
-
-- [[Setup and Installation]]
-- [[Run MCMICRO]]
-- [[ROI Annotation in OMERO]]
-- [[Merge and Threshold Quantification Tables]]
-- [[Gating and QC with Gater]]
-- [[Spatial and Quantitative Analysis with CycifAnalyzeR]]
-- [[Example Workflows]]
-- [[Troubleshooting and Tips]]
-
----
-
 For step-by-step instructions and examples, explore the individual wiki pages linked above.
