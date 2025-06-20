@@ -60,7 +60,7 @@ Each ROI label should follow the naming convention: posN or negN, where N refers
 
 ### 2.3 Export ROI Coordinates
 
-Use the export_omero_roi.js script to extract coordinates of all defined ROIs. The script can batch-process multiple samples. However, it occasionally skips samples, so it is recommended to run it on small batches (e.g., 5 samples at a time) to easily detect and retry any failures.
+Use the [export_omero_roi.js]() script to extract coordinates of all defined ROIs. The script can batch-process multiple samples. However, it occasionally skips samples, so it is recommended to run it on small batches (e.g., 5 samples at a time) to easily detect and retry any failures.
 ##	3.	Output
 
 By completing this step, you should have:
