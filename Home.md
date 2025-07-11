@@ -27,8 +27,7 @@ Merge multi-compartment quantification outputs and apply thresholding to clean s
 ### [[5. Spatial and Quantitative Analysis with CycifAnalyzeR]]
 Compile gated data into CycifStack objects and analyze them using CycifAnalyzeR. This includes cell type validation, local density estimation, spatial pattern analysis, and statistical modeling.
 
-### 6. Iterative QC
-- [[6. Iterative QC/Review Quantification and Update ROIs]]
+### [[6. Iterative QC/Review Quantification and Update ROIs]]
 
 ---
 
